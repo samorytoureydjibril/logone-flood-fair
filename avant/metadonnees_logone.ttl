@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Metadonnees FAIR du graphe Logone - Semaine 2 - MOKO
+
+<https://w3id.org/logone/flood/v0.1> a dcat:Dataset ;
+  dct:title "Logone Flood Ontology"@en ,
+            "Ontologie d'inondation du Logone"@fr ;
+  dct:issued "2026-11-13"^^xsd:date ;
+  dct:creator "Aminou Halidou" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:identifier "https://w3id.org/logone/flood/v0.1" ;
+  dcat:keyword "flood" ,
+               "fluvial flood" ,
+               "ontology" ,
+               "knowledge graph" ,
+               "Logone" ,
+               "Yagoua" ,
+               "Cameroon" ,
+               "SHACL" ,
+               "GeoSPARQL" ,
+               "SOSA" ,
+               "bilingual EN/FR" ;
+  dcat:version "0.3" .
