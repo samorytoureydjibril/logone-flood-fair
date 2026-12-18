@@ -1,0 +1,114 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/logone/flood> a dcat:Dataset ;
+    dct:conformsTo <http://www.opengis.net/doc/IS/geosparql/1.1>,
+        <https://www.w3.org/TR/shacl/>,
+        <https://www.w3.org/TR/vocab-ssn/> ;
+    dct:contributor <https://orcid.org/0009-0008-4830-8369> ;
+    dct:creator <https://orcid.org/0000-0002-6863-6887> ;
+    dct:description "Ontology and knowledge graph of Logone river floods (Far North Cameroon, Yagoua area). These metadata describe the dataset; the ontology itself is not published with them."@en,
+        "Ontologie et graphe de connaissances des inondations fluviales du Logone (Extrême-Nord du Cameroun, secteur de Yagoua). Ces métadonnées décrivent le jeu de données ; l'ontologie elle-même n'est pas publiée avec elles."@fr ;
+    dct:identifier "https://w3id.org/logone/flood" ;
+    dct:issued "2026-11-13"^^xsd:date ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG>,
+        <http://publications.europa.eu/resource/authority/language/FRA> ;
+    dct:modified "2026-12-16"^^xsd:date ;
+    dct:publisher <https://ror.org/022zbs961> ;
+    dct:spatial <http://www.wikidata.org/entity/Q523657>,
+        <http://www.wikidata.org/entity/Q645191> ;
+    dct:title "Logone Flood Ontology"@en,
+        "Ontologie d'inondation du Logone"@fr ;
+    dcat:contactPoint <https://w3id.org/logone/flood#contact> ;
+    dcat:distribution <https://w3id.org/logone/flood#distribution-jsonld>,
+        <https://w3id.org/logone/flood#distribution-rdfxml>,
+        <https://w3id.org/logone/flood#distribution-ttl> ;
+    dcat:hasCurrentVersion <https://w3id.org/logone/flood/v0.3> ;
+    dcat:keyword "Cameroon",
+        "Logone",
+        "Yagoua",
+        "flood",
+        "fluvial flood",
+        "knowledge graph",
+        "ontology" ;
+    dcat:landingPage <https://samorytoureydjibril.github.io/logone-flood-fair/> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/ENVI> ;
+    dcat:version "0.3" .
+
+<http://publications.europa.eu/resource/authority/data-theme/ENVI> a skos:Concept ;
+    skos:prefLabel "Environment"@en .
+
+<http://www.opengis.net/doc/IS/geosparql/1.1> a dct:Standard ;
+    dct:title "GeoSPARQL 1.1" .
+
+<http://www.wikidata.org/entity/Q523657> a dct:Location ;
+    rdfs:label "Yagoua" .
+
+<http://www.wikidata.org/entity/Q645191> a dct:Location ;
+    rdfs:label "Logone River" .
+
+<https://orcid.org/0000-0002-6863-6887> a foaf:Person ;
+    foaf:name "Aminou Halidou" .
+
+<https://orcid.org/0009-0008-4830-8369> a foaf:Person ;
+    foaf:name "Moko Motho Péguy" .
+
+<https://ror.org/022zbs961> a foaf:Organization ;
+    foaf:name "Université de Yaoundé I" .
+
+<https://w3id.org/logone/flood#contact> a vcard:Kind ;
+    vcard:fn "Aminou Halidou" ;
+    vcard:hasEmail <mailto:halidou.aminou@facsciences-uy1.cm> .
+
+<https://w3id.org/logone/flood#distribution-jsonld> a dcat:Distribution ;
+    dct:description "DCAT-AP metadata of the Logone dataset, serialised as JSON-LD."@en,
+        "Métadonnées DCAT-AP du jeu de données Logone, sérialisées en JSON-LD."@fr ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/JSON_LD> ;
+    dct:issued "2026-11-13"^^xsd:date ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:modified "2026-12-16"^^xsd:date ;
+    dct:title "Métadonnées (JSON-LD)"@fr ;
+    dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld> ;
+    dcat:byteSize 11720.0 ;
+    dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/ld+json> .
+
+<https://w3id.org/logone/flood#distribution-rdfxml> a dcat:Distribution ;
+    dct:description "DCAT-AP metadata of the Logone dataset, serialised as RDF/XML."@en,
+        "Métadonnées DCAT-AP du jeu de données Logone, sérialisées en RDF/XML."@fr ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_XML> ;
+    dct:issued "2026-11-13"^^xsd:date ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:modified "2026-12-16"^^xsd:date ;
+    dct:title "Métadonnées (RDF/XML)"@fr ;
+    dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf> ;
+    dcat:byteSize 9297.0 ;
+    dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/application/rdf+xml> .
+
+<https://w3id.org/logone/flood#distribution-ttl> a dcat:Distribution ;
+    dct:description "DCAT-AP metadata of the Logone dataset, serialised as Turtle."@en,
+        "Métadonnées DCAT-AP du jeu de données Logone, sérialisées en Turtle."@fr ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/TURTLE> ;
+    dct:issued "2026-11-13"^^xsd:date ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:modified "2026-12-16"^^xsd:date ;
+    dct:title "Métadonnées (Turtle)"@fr ;
+    dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl> ;
+    dcat:byteSize 5938.0 ;
+    dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> .
+
+<https://www.w3.org/TR/shacl/> a dct:Standard ;
+    dct:title "SHACL" .
+
+<https://www.w3.org/TR/vocab-ssn/> a dct:Standard ;
+    dct:title "SOSA/SSN" .
+
+<https://creativecommons.org/publicdomain/zero/1.0/> a dct:LicenseDocument .
+
