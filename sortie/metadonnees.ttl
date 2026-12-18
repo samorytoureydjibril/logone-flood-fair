@@ -74,7 +74,7 @@
     dct:modified "2026-12-16"^^xsd:date ;
     dct:title "Métadonnées (JSON-LD)"@fr ;
     dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld> ;
-    dcat:byteSize 11720.0 ;
+    dcat:byteSize 11724.0 ;
     dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/application/ld+json> .
 
@@ -87,20 +87,20 @@
     dct:modified "2026-12-16"^^xsd:date ;
     dct:title "Métadonnées (RDF/XML)"@fr ;
     dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf> ;
-    dcat:byteSize 9297.0 ;
+    dcat:byteSize 9301.0 ;
     dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/application/rdf+xml> .
 
 <https://w3id.org/logone/flood#distribution-ttl> a dcat:Distribution ;
     dct:description "DCAT-AP metadata of the Logone dataset, serialised as Turtle."@en,
         "Métadonnées DCAT-AP du jeu de données Logone, sérialisées en Turtle."@fr ;
-    dct:format <http://publications.europa.eu/resource/authority/file-type/TURTLE> ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
     dct:issued "2026-11-13"^^xsd:date ;
     dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
     dct:modified "2026-12-16"^^xsd:date ;
     dct:title "Métadonnées (Turtle)"@fr ;
     dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl> ;
-    dcat:byteSize 5938.0 ;
+    dcat:byteSize 5942.0 ;
     dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> .
 

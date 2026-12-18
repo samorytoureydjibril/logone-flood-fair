@@ -8,6 +8,11 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vcard="http://www.w3.org/2006/vcard/ns#"
 >
+  <rdf:Description rdf:about="https://w3id.org/logone/flood#contact">
+    <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Kind"/>
+    <vcard:fn>Aminou Halidou</vcard:fn>
+    <vcard:hasEmail rdf:resource="mailto:halidou.aminou@facsciences-uy1.cm"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/logone/flood#distribution-rdfxml">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
     <dct:title xml:lang="fr">Métadonnées (RDF/XML)</dct:title>
@@ -18,9 +23,23 @@
     <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-13</dct:issued>
     <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
     <dct:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
-    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9297</dcat:byteSize>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9301</dcat:byteSize>
     <dcat:downloadURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf"/>
     <dcat:accessURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/logone/flood#distribution-jsonld">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="fr">Métadonnées (JSON-LD)</dct:title>
+    <dct:description xml:lang="fr">Métadonnées DCAT-AP du jeu de données Logone, sérialisées en JSON-LD.</dct:description>
+    <dct:description xml:lang="en">DCAT-AP metadata of the Logone dataset, serialised as JSON-LD.</dct:description>
+    <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/ld+json"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON_LD"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-13</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
+    <dct:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11724</dcat:byteSize>
+    <dcat:downloadURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld"/>
+    <dcat:accessURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/logone/flood">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
@@ -57,58 +76,9 @@
     <dcat:distribution rdf:resource="https://w3id.org/logone/flood#distribution-jsonld"/>
     <dcat:distribution rdf:resource="https://w3id.org/logone/flood#distribution-rdfxml"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/logone/flood#distribution-ttl">
-    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="fr">Métadonnées (Turtle)</dct:title>
-    <dct:description xml:lang="fr">Métadonnées DCAT-AP du jeu de données Logone, sérialisées en Turtle.</dct:description>
-    <dct:description xml:lang="en">DCAT-AP metadata of the Logone dataset, serialised as Turtle.</dct:description>
-    <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/text/turtle"/>
-    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/TURTLE"/>
-    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-13</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
-    <dct:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
-    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5938</dcat:byteSize>
-    <dcat:downloadURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl"/>
-    <dcat:accessURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.wikidata.org/entity/Q523657">
-    <rdf:type rdf:resource="http://purl.org/dc/terms/Location"/>
-    <rdfs:label>Yagoua</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/logone/flood#distribution-jsonld">
-    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dct:title xml:lang="fr">Métadonnées (JSON-LD)</dct:title>
-    <dct:description xml:lang="fr">Métadonnées DCAT-AP du jeu de données Logone, sérialisées en JSON-LD.</dct:description>
-    <dct:description xml:lang="en">DCAT-AP metadata of the Logone dataset, serialised as JSON-LD.</dct:description>
-    <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/application/ld+json"/>
-    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/JSON_LD"/>
-    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-13</dct:issued>
-    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
-    <dct:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
-    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11720</dcat:byteSize>
-    <dcat:downloadURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld"/>
-    <dcat:accessURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.wikidata.org/entity/Q645191">
-    <rdf:type rdf:resource="http://purl.org/dc/terms/Location"/>
-    <rdfs:label>Logone River</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://orcid.org/0009-0008-4830-8369">
-    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
-    <foaf:name>Moko Motho Péguy</foaf:name>
-  </rdf:Description>
   <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/data-theme/ENVI">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <skos:prefLabel xml:lang="en">Environment</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/logone/flood#contact">
-    <rdf:type rdf:resource="http://www.w3.org/2006/vcard/ns#Kind"/>
-    <vcard:fn>Aminou Halidou</vcard:fn>
-    <vcard:hasEmail rdf:resource="mailto:halidou.aminou@facsciences-uy1.cm"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://orcid.org/0000-0002-6863-6887">
-    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
-    <foaf:name>Aminou Halidou</foaf:name>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.opengis.net/doc/IS/geosparql/1.1">
     <rdf:type rdf:resource="http://purl.org/dc/terms/Standard"/>
@@ -118,12 +88,42 @@
     <rdf:type rdf:resource="http://purl.org/dc/terms/Standard"/>
     <dct:title>SOSA/SSN</dct:title>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/logone/flood#distribution-ttl">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="fr">Métadonnées (Turtle)</dct:title>
+    <dct:description xml:lang="fr">Métadonnées DCAT-AP du jeu de données Logone, sérialisées en Turtle.</dct:description>
+    <dct:description xml:lang="en">DCAT-AP metadata of the Logone dataset, serialised as Turtle.</dct:description>
+    <dcat:mediaType rdf:resource="http://www.iana.org/assignments/media-types/text/turtle"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE"/>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-13</dct:issued>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-16</dct:modified>
+    <dct:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+    <dcat:byteSize rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5942</dcat:byteSize>
+    <dcat:downloadURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl"/>
+    <dcat:accessURL rdf:resource="https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://www.w3.org/TR/shacl/">
     <rdf:type rdf:resource="http://purl.org/dc/terms/Standard"/>
     <dct:title>SHACL</dct:title>
   </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0000-0002-6863-6887">
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <foaf:name>Aminou Halidou</foaf:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.wikidata.org/entity/Q523657">
+    <rdf:type rdf:resource="http://purl.org/dc/terms/Location"/>
+    <rdfs:label>Yagoua</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.wikidata.org/entity/Q645191">
+    <rdf:type rdf:resource="http://purl.org/dc/terms/Location"/>
+    <rdfs:label>Logone River</rdfs:label>
+  </rdf:Description>
   <rdf:Description rdf:about="https://creativecommons.org/publicdomain/zero/1.0/">
     <rdf:type rdf:resource="http://purl.org/dc/terms/LicenseDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0009-0008-4830-8369">
+    <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+    <foaf:name>Moko Motho Péguy</foaf:name>
   </rdf:Description>
   <rdf:Description rdf:about="https://ror.org/022zbs961">
     <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
