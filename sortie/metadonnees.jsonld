@@ -1,5 +1,16 @@
 [
   {
+    "@id": "http://www.wikidata.org/entity/Q645191",
+    "@type": [
+      "http://purl.org/dc/terms/Location"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Logone River"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/logone/flood#distribution-jsonld",
     "@type": [
       "http://www.w3.org/ns/dcat#Distribution"
@@ -65,35 +76,36 @@
     ]
   },
   {
-    "@id": "https://w3id.org/logone/flood#contact",
+    "@id": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
     "@type": [
-      "http://www.w3.org/2006/vcard/ns#Kind"
+      "http://www.w3.org/2004/02/skos/core#Concept"
     ],
-    "http://www.w3.org/2006/vcard/ns#fn": [
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
-        "@value": "Aminou Halidou"
-      }
-    ],
-    "http://www.w3.org/2006/vcard/ns#hasEmail": [
-      {
-        "@id": "mailto:halidou.aminou@facsciences-uy1.cm"
+        "@language": "en",
+        "@value": "Environment"
       }
     ]
   },
   {
-    "@id": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@id": "https://orcid.org/0009-0008-4830-8369",
     "@type": [
-      "http://purl.org/dc/terms/LicenseDocument"
-    ]
-  },
-  {
-    "@id": "https://ror.org/022zbs961",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Organization"
+      "http://xmlns.com/foaf/0.1/Person"
     ],
     "http://xmlns.com/foaf/0.1/name": [
       {
-        "@value": "Université de Yaoundé I"
+        "@value": "Moko Motho Péguy"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.opengis.net/doc/IS/geosparql/1.1",
+    "@type": [
+      "http://purl.org/dc/terms/Standard"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "GeoSPARQL 1.1"
       }
     ]
   },
@@ -109,67 +121,13 @@
     ]
   },
   {
-    "@id": "https://w3id.org/logone/flood#distribution-rdfxml",
+    "@id": "http://www.wikidata.org/entity/Q523657",
     "@type": [
-      "http://www.w3.org/ns/dcat#Distribution"
+      "http://purl.org/dc/terms/Location"
     ],
-    "http://purl.org/dc/terms/description": [
+    "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@language": "fr",
-        "@value": "Métadonnées DCAT-AP du jeu de données Logone, sérialisées en RDF/XML."
-      },
-      {
-        "@language": "en",
-        "@value": "DCAT-AP metadata of the Logone dataset, serialised as RDF/XML."
-      }
-    ],
-    "http://purl.org/dc/terms/format": [
-      {
-        "@id": "http://publications.europa.eu/resource/authority/file-type/RDF_XML"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-11-13"
-      }
-    ],
-    "http://purl.org/dc/terms/license": [
-      {
-        "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
-    ],
-    "http://purl.org/dc/terms/modified": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-16"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "fr",
-        "@value": "Métadonnées (RDF/XML)"
-      }
-    ],
-    "http://www.w3.org/ns/dcat#accessURL": [
-      {
-        "@id": "https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf"
-      }
-    ],
-    "http://www.w3.org/ns/dcat#byteSize": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-        "@value": "9603"
-      }
-    ],
-    "http://www.w3.org/ns/dcat#downloadURL": [
-      {
-        "@id": "https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf"
-      }
-    ],
-    "http://www.w3.org/ns/dcat#mediaType": [
-      {
-        "@id": "http://www.iana.org/assignments/media-types/application/rdf+xml"
+        "@value": "Yagoua"
       }
     ]
   },
@@ -224,7 +182,7 @@
     "http://www.w3.org/ns/dcat#byteSize": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-        "@value": "6132"
+        "@value": "6171"
       }
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
@@ -239,14 +197,48 @@
     ]
   },
   {
-    "@id": "http://www.wikidata.org/entity/Q645191",
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
     "@type": [
-      "http://purl.org/dc/terms/Location"
+      "http://purl.org/dc/terms/RightsStatement"
+    ]
+  },
+  {
+    "@id": "https://www.w3.org/TR/vocab-ssn/",
+    "@type": [
+      "http://purl.org/dc/terms/Standard"
     ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
+    "http://purl.org/dc/terms/title": [
       {
-        "@value": "Logone River"
+        "@value": "SOSA/SSN"
       }
+    ]
+  },
+  {
+    "@id": "https://ror.org/022zbs961",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Organization"
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Université de Yaoundé I"
+      }
+    ]
+  },
+  {
+    "@id": "https://orcid.org/0000-0002-6863-6887",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Aminou Halidou"
+      }
+    ]
+  },
+  {
+    "@id": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "@type": [
+      "http://purl.org/dc/terms/LicenseDocument"
     ]
   },
   {
@@ -399,75 +391,83 @@
     ]
   },
   {
-    "@id": "https://orcid.org/0009-0008-4830-8369",
+    "@id": "https://w3id.org/logone/flood#contact",
     "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
+      "http://www.w3.org/2006/vcard/ns#Kind"
     ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Moko Motho Péguy"
-      }
-    ]
-  },
-  {
-    "@id": "https://www.w3.org/TR/vocab-ssn/",
-    "@type": [
-      "http://purl.org/dc/terms/Standard"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@value": "SOSA/SSN"
-      }
-    ]
-  },
-  {
-    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
-    "@type": [
-      "http://purl.org/dc/terms/RightsStatement"
-    ]
-  },
-  {
-    "@id": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Environment"
-      }
-    ]
-  },
-  {
-    "@id": "http://www.opengis.net/doc/IS/geosparql/1.1",
-    "@type": [
-      "http://purl.org/dc/terms/Standard"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@value": "GeoSPARQL 1.1"
-      }
-    ]
-  },
-  {
-    "@id": "http://www.wikidata.org/entity/Q523657",
-    "@type": [
-      "http://purl.org/dc/terms/Location"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Yagoua"
-      }
-    ]
-  },
-  {
-    "@id": "https://orcid.org/0000-0002-6863-6887",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
+    "http://www.w3.org/2006/vcard/ns#fn": [
       {
         "@value": "Aminou Halidou"
+      }
+    ],
+    "http://www.w3.org/2006/vcard/ns#hasEmail": [
+      {
+        "@id": "mailto:halidou.aminou@facsciences-uy1.cm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/logone/flood#distribution-rdfxml",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "fr",
+        "@value": "Métadonnées DCAT-AP du jeu de données Logone, sérialisées en RDF/XML."
+      },
+      {
+        "@language": "en",
+        "@value": "DCAT-AP metadata of the Logone dataset, serialised as RDF/XML."
+      }
+    ],
+    "http://purl.org/dc/terms/format": [
+      {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/RDF_XML"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-11-13"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/modified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-16"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "fr",
+        "@value": "Métadonnées (RDF/XML)"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#accessURL": [
+      {
+        "@id": "https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#byteSize": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "9603"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "http://www.iana.org/assignments/media-types/application/rdf+xml"
       }
     ]
   }

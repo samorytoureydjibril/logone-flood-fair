@@ -77,7 +77,7 @@
     dct:modified "2026-12-16"^^xsd:date ;
     dct:title "Métadonnées (JSON-LD)"@fr ;
     dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld> ;
-    dcat:byteSize 12042.0 ;
+    dcat:byteSize "12042"^^xsd:decimal ;
     dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.jsonld> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/application/ld+json> .
 
@@ -90,7 +90,7 @@
     dct:modified "2026-12-16"^^xsd:date ;
     dct:title "Métadonnées (RDF/XML)"@fr ;
     dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf> ;
-    dcat:byteSize 9603.0 ;
+    dcat:byteSize "9603"^^xsd:decimal ;
     dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.rdf> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/application/rdf+xml> .
 
@@ -103,7 +103,7 @@
     dct:modified "2026-12-16"^^xsd:date ;
     dct:title "Métadonnées (Turtle)"@fr ;
     dcat:accessURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl> ;
-    dcat:byteSize 6132.0 ;
+    dcat:byteSize "6171"^^xsd:decimal ;
     dcat:downloadURL <https://samorytoureydjibril.github.io/logone-flood-fair/sortie/metadonnees.ttl> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/turtle> .
 
