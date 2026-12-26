@@ -1,0 +1,17 @@
+etat;type;G1;G2;G3;G4;G5;G6;G7;url
+M0;minimal;0;0;0;0;0;0;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/M0/
+A1;ajout G1;1;0;0;0;0;0;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A1/
+A2;ajout G2;0;1;0;0;0;0;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A2/
+A3;ajout G3;0;0;1;0;0;0;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A3/
+A4;ajout G4;0;0;0;1;0;0;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A4/
+A5;ajout G5;0;0;0;0;1;0;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A5/
+A6;ajout G6;0;0;0;0;0;1;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A6/
+A7;ajout G7;0;0;0;0;0;0;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/A7/
+C0;complet;1;1;1;1;1;1;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/C0/
+R1;retrait G1;0;1;1;1;1;1;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R1/
+R2;retrait G2;1;0;1;1;1;1;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R2/
+R3;retrait G3;1;1;0;1;1;1;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R3/
+R4;retrait G4;1;1;1;0;1;1;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R4/
+R5;retrait G5;1;1;1;1;0;1;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R5/
+R6;retrait G6;1;1;1;1;1;0;1;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R6/
+R7;retrait G7;1;1;1;1;1;1;0;https://samorytoureydjibril.github.io/logone-flood-fair/etats/R7/
